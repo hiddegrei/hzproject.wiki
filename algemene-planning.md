@@ -7,3 +7,6 @@ Op deze pagina leggen we vast wat onze algemene planning is op een werkdag.
     in deze blokken kan een kwartier pauze worden gehouden
 
     12-13 pauze
+
+
+vrijdagen houden we vrij om onze code te refactoren en onopgeloste issues af te maken.
