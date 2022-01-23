@@ -1,7 +1,7 @@
 ## ### De volgende feedback hebben we ontvangen nadat we de basisschool hebben bezocht om onze paper prototype te laten zien:
 
 ## Betekenis tekens achter de opmerkingen:
-Een + betekent positief aspect van het spel
+Een + betekent positief aspect van het spel.
 Een - betekent een verbetering of punt om te verbeteren
 
 ### opmerkingen spel:
