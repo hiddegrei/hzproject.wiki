@@ -1,5 +1,9 @@
 ## ### De volgende feedback hebben we ontvangen nadat we de basisschool hebben bezocht om onze paper prototype te laten zien:
 
+## Betekenis tekens achter de opmerkingen:
+Een + betekent positief aspect van het spel
+Een - betekent een verbetering of punt om te verbeteren
+
 ### opmerkingen spel:
 - WW herhalen om het te confirmeren
 - uitroepteken wanneer de robots draaien
@@ -13,10 +17,10 @@
 
 ### Opmerkingen van de kinderen
 **groep 1:**
-- Politie agenten bewegen, goed dat wij kunnen lopen
-- leuk omdat het op cluedo lijkt
-- op bord zelf nog iets leuks maken
-- iets doen om te lopen (dobbelsteen)
+- Politie agenten bewegen, goed dat wij kunnen lopen +
+- leuk omdat het op cluedo lijkt +
+- op bord zelf nog iets leuks maken -
+- iets doen om te lopen (dobbelsteen) -
 
 **groep 2**
 - Het spel duurt te lang om te spelen, Wel een super leuk spel
@@ -69,6 +73,14 @@ Alle kinderen herkenden ons spel nog van de demo op karton, dus we hebben een go
 - dat bewakers kunnen omdraaien -
 - poppetje gaat langzaam -
 
+### Feedback van familie en vrienden:
+- De game is leuk en interessant +
+- Moeilijk om punten te verdienen -
+- De games willen nog weleens vastlopen -
+- De agenten zien er niet als agenten uit -
+- De spellen zijn van een goed niveau +
+- Goede moeilijkheidsgraad in de map +
+- Goede verwerking van de feedback in het spel +
 
 **Developers**
 een bug: we werden naar de gevangenis gestuurd maar zaten daar vast.
