@@ -6,7 +6,9 @@
 6. Stand-down (online) dinsdag 11 januari 2022 13.30
 7. Stand-down (online) woensdag 12 januari 2022 13.30
 8. Stand-down (online) donderdag 13 januari 2022 13.30
-9. stand-down (online) maandag 17 januari 2022 13.30
-10. Stand-down (online) dinsdag 18 januari 2022 13.30
-11. Stand-down (online) woensdag 19 januari 2022 13.30
-12. Stand-down (online) donderdag 20 januari 2022 13.30
+9. Refactor-day (online) vrijdag 14 januari 2022 13.30
+10. stand-down (online) maandag 17 januari 2022 13.30
+11. Stand-down (online) dinsdag 18 januari 2022 13.30
+12. Stand-down (online) woensdag 19 januari 2022 13.30
+13. Stand-down (online) donderdag 20 januari 2022 13.30
+14. Refactor-day (online) vrijdag 21 januari 2022 10.00
