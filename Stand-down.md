@@ -1,0 +1,12 @@
+stand-down (online) maandag 20 december 2021 13.30
+stand-down (online) dinsdag 21 december 2021 13.30
+Stand-down (online) woensdag 22 december 2021 13.30
+Stand-down (online) donderdag 23 december 2021 13.30
+stand-down (online) maandag 10 januari 2022 13.30
+Stand-down (online) dinsdag 11 januari 2022 13.30
+Stand-down (online) woensdag 12 januari 2022 13.30
+Stand-down (online) donderdag 13 januari 2022 13.30
+stand-down (online) maandag 17 januari 2022 13.30
+Stand-down (online) dinsdag 18 januari 2022 13.30
+Stand-down (online) woensdag 19 januari 2022 13.30
+Stand-down (online) donderdag 20 januari 2022 13.30
